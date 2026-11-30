@@ -2,7 +2,7 @@
   "mcpServers": {
     "okfindex": {
       "type": "http",
-      "url": "https://okfindex.com/mcp?checkout=site"
+      "url": "https://okfindex.com/mcp?checkout=site&perfil=completo"
     }
   }
 }

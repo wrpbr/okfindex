@@ -38,7 +38,10 @@ OKF Index is independent of the OKF specification publisher.
 
 ## Access and cost
 
-Public bundle search is free. Private storage, conversion and other paid operations have their own limits.
+Without an account, only the first page of `GET https://okfindex.com/api/bundles` opens, over HTTP. A free account
+(OAuth sign-in in the MCP client, or an API key) gets 5 lookups per day across bundle and federal-law reads; beyond
+that, each call costs US$ 0.05 through x402 or prepaid credit. Private storage, conversion and other paid operations
+have their own limits.
 If a tool requires payment, complete the purchase on the website. The connection above disables payment
 transactions through the assistant. Read the current conditions when opening the paid feature.
 
